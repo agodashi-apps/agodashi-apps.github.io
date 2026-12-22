@@ -348,6 +348,7 @@ a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 6px;
   padding: 8px 14px;
   border-radius: 8px;
   font-size: 0.86rem;
@@ -383,18 +384,134 @@ a {
 }
 
 .info-box p {
-  margin: 0 0 12px;
+  margin: 0 0 16px;
   font-size: 0.94rem;
 }
 
-.steps-list {
+.ss-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 18px;
+}
+
+.ss-figure {
   margin: 0;
-  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ss-step-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   font-size: 0.93rem;
 }
 
-.steps-list li {
-  margin-bottom: 4px;
+.step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #ef4444;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.ss-mock {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 215px;
+  background: #005a9e;
+  color: #ffffff;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  font-size: 0.82rem;
+}
+
+.ss-mock-bar {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 6px 14px;
+  font-size: 0.74rem;
+  opacity: 0.9;
+}
+
+.ss-mock-body {
+  padding: 14px 16px 10px;
+  flex: 1;
+}
+
+.ss-mock-title {
+  font-size: 1.02rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.ss-mock-text {
+  font-size: 0.78rem;
+  line-height: 1.5;
+  opacity: 0.92;
+  margin-bottom: 12px;
+}
+
+.ss-mock-meta {
+  font-size: 0.8rem;
+  line-height: 1.7;
+  opacity: 0.94;
+}
+
+.ss-highlight-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ss-mock-link {
+  text-decoration: underline;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.ss-highlight {
+  outline: 2.5px solid #ff4d4f;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgba(255, 77, 79, 0.28);
+  border-radius: 4px;
+}
+
+.ss-pointer {
+  background: #ef4444;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.ss-mock-footer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px 14px;
+}
+
+.ss-mock-btn {
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: #fff;
+  padding: 4px 14px;
+  font-size: 0.78rem;
+  border-radius: 2px;
 }
 
 /* Support */
