@@ -515,48 +515,36 @@ a {
 }
 
 /* Support */
-.support-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-  gap: 16px;
+.support-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
-.support-card {
-  display: block;
+.support-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   background: var(--card);
   border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 20px;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 0.96rem;
+  font-weight: 700;
   transition: border-color 0.15s, transform 0.15s;
 }
 
-.support-card:hover {
+.support-btn:hover {
   border-color: var(--accent);
   transform: translateY(-2px);
 }
 
-.support-head {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 10px;
-}
-
-.support-head h3 {
-  margin: 0;
-  font-size: 1.05rem;
-}
-
-.support-sub {
-  display: block;
-  font-size: 0.8rem;
-  color: var(--muted);
-}
-
-.support-text {
-  margin: 0;
-  font-size: 0.9rem;
-  color: var(--muted);
+.ico-md {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  font-size: 14px;
+  flex-shrink: 0;
 }
 
 /* Footer */

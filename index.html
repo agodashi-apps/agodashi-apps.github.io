@@ -54,7 +54,6 @@
       <div class="container">
         <div class="section-head">
           <h2 data-i18n="apps_heading">公開中のアプリ</h2>
-          <p class="muted" data-i18n="apps_sub">Windows 10 / 11 対応・インストール不要（ZIP を展開して .exe を起動するだけ）</p>
         </div>
 
         <div class="app-grid">
@@ -112,6 +111,7 @@
               <li>YouTube / Twitch</li>
               <li data-i18n="fm_tag2">配信開始通知</li>
               <li data-i18n="fm_tag3">読み上げ / OBS連携</li>
+              <li data-i18n="fm_tag4">9言語対応</li>
             </ul>
             <div class="card-actions">
               <a class="btn btn-primary" href="https://github.com/agodashi-apps/futamado/releases/latest/download/Futamado.zip">
@@ -202,34 +202,16 @@
           </p>
         </div>
 
-        <div class="support-grid">
-          <a class="support-card" href="https://note.com/agodashi_nabe" target="_blank" rel="noopener">
-            <div class="support-head">
-              <span class="ico-badge ico-note ico-lg" aria-hidden="true">n</span>
-              <div>
-                <h3>note</h3>
-                <span class="support-sub" data-i18n="sup_note_sub">日本の方はこちら（記事のチップで応援）</span>
-              </div>
-            </div>
-            <p class="support-text" data-i18n="sup_note_desc">
-              各アプリの紹介記事・使い方を公開しています。記事下のチップ（サポート）機能から気軽に応援いただけます。
-            </p>
+        <div class="support-links">
+          <a class="support-btn" href="https://note.com/agodashi_nabe" target="_blank" rel="noopener">
+            <span class="ico-badge ico-note ico-md" aria-hidden="true">n</span>
+            <span>note</span>
           </a>
 
-          <a class="support-card" href="https://github.com/sponsors/agodashi-apps" target="_blank" rel="noopener">
-            <div class="support-head">
-              <span class="ico-badge ico-gh ico-lg" aria-hidden="true">♥</span>
-              <div>
-                <div class="app-title-row">
-                  <h3>GitHub Sponsors</h3>
-                  <span class="soon-badge" data-i18n="sup_gh_badge">準備中</span>
-                </div>
-                <span class="support-sub" data-i18n="sup_gh_sub">海外・GitHub ユーザー向け（単発 / 月額）</span>
-              </div>
-            </div>
-            <p class="support-text" data-i18n="sup_gh_desc">
-              GitHub アカウントをお持ちの方・海外の方向けの支援窓口です（単発のコーヒー1杯から対応予定）。
-            </p>
+          <a class="support-btn" href="https://github.com/sponsors/agodashi-apps" target="_blank" rel="noopener">
+            <span class="ico-badge ico-gh ico-md" aria-hidden="true">♥</span>
+            <span>GitHub Sponsors</span>
+            <span class="soon-badge" data-i18n="sup_gh_badge">準備中</span>
           </a>
         </div>
       </div>
@@ -257,7 +239,6 @@
           hero_title: "あごだしアプリ -Agodashi Apps-",
           hero_desc: "個人で制作している Windows 向けのデスクトップツールをまとめています。",
           apps_heading: "公開中のアプリ",
-          apps_sub: "Windows 10 / 11 対応・インストール不要（ZIP を展開して .exe を起動するだけ）",
           sc_tagline: "1000Hz 読み取り専用 アケコン・レバレス・パッド入力チェッカー",
           sc_desc: "XInput / DirectInput HID の入力を 1000Hz で計測し、60fps 格闘ゲームで抜けやすい 1F（16.67ms）未満の入力やチャタリング、0F 消失をリアルタイム可視化します。仮想ドライバ不使用・完全読み取り専用。",
           sc_tag1: "完全読み取り専用",
@@ -267,6 +248,7 @@
           fm_desc: "YouTube と Twitch の同時配信コメントを1つのウィンドウで並べて閲覧・投稿できる軽量ビューアーです。別々表示・まとめて表示、配信開始通知、読み上げ（棒読みちゃん / VOICEVOX）、OBS オーバーレイ出力に対応しています。",
           fm_tag2: "配信開始通知",
           fm_tag3: "読み上げ / OBS連携",
+          fm_tag4: "9言語対応",
           btn_download: "最新版をダウンロード (ZIP)",
           ss_heading: "初回起動時の Windows SmartScreen 警告について",
           ss_intro: "個人開発アプリで有料のコード署名証明書を付けていないため、初回起動時に Windows Defender SmartScreen の青い警告画面が表示されることがあります。以下の手順でそのまま起動できます（次回以降は表示されません）。",
@@ -283,11 +265,7 @@
           ss_click_here_r: "ここをクリック ▶",
           sup_heading: "開発を応援する / Support",
           sup_desc: "アプリを気に入っていただけたら、開発の励みに応援いただけると嬉しいです。",
-          sup_note_sub: "日本の方はこちら（記事のチップで応援）",
-          sup_note_desc: "各アプリの紹介記事・使い方を公開しています。記事下のチップ（サポート）機能から気軽に応援いただけます。",
           sup_gh_badge: "準備中",
-          sup_gh_sub: "海外・GitHub ユーザー向け（単発 / 月額）",
-          sup_gh_desc: "GitHub アカウントをお持ちの方・海外の方向けの支援窓口です（単発のコーヒー1杯から対応予定）。",
         },
         en: {
           nav_apps: "Apps",
@@ -296,7 +274,6 @@
           hero_title: "Agodashi Apps",
           hero_desc: "A collection of personal desktop utilities for Windows.",
           apps_heading: "Published Apps",
-          apps_sub: "Windows 10 / 11 — Portable ZIP, just extract and run.",
           sc_tagline: "1000Hz Read-Only Arcade Stick, Leverless & Gamepad Input Analyzer",
           sc_desc: "Polls XInput / DirectInput HID at 1000Hz to visualize sub-1F (<16.67ms) dropped inputs, chatter, and 0F misses in 60fps fighting games. 100% read-only with zero virtual drivers.",
           sc_tag1: "100% Read-Only",
@@ -306,6 +283,7 @@
           fm_desc: "A lightweight desktop viewer to read and post comments across YouTube and Twitch simulcasts in one window. Features split/unified views, live notifications, TTS (BouyomiChan / VOICEVOX), and OBS overlay.",
           fm_tag2: "Live Notifications",
           fm_tag3: "TTS & OBS Overlay",
+          fm_tag4: "9 Languages",
           btn_download: "Download Latest (ZIP)",
           ss_heading: "About Windows SmartScreen Warnings",
           ss_intro: "Because these indie apps do not include a paid code-signing certificate, Windows Defender SmartScreen may show a blue warning dialog on first launch. Follow the two steps below to launch (only needed once).",
@@ -322,11 +300,7 @@
           ss_click_here_r: "Click here ▶",
           sup_heading: "Support Development",
           sup_desc: "If you find these apps useful, your support is always appreciated!",
-          sup_note_sub: "For Japanese users (note tip / support)",
-          sup_note_desc: "App introductions and guides are published on note. You can send an optional tip from any article page.",
           sup_gh_badge: "Coming Soon",
-          sup_gh_sub: "For international & GitHub users (One-time / Monthly)",
-          sup_gh_desc: "Support via GitHub Sponsors (one-time coffee or monthly sponsorship, coming soon).",
         }
       };
 
