@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>agodashi-apps — Windows Desktop Tools</title>
+  <meta name="description" content="agodashi-apps が制作・公開している Windows 向けデスクトップアプリ一覧。StickChecker / ふたまど -Futamado- など。">
+  <link rel="icon" type="image/png" href="assets/stickchecker.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">agodashi-apps</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#apps" data-i18n="nav_apps">アプリ一覧</a>
+        <a href="#smartscreen" data-i18n="nav_smartscreen">起動時の警告</a>
+        <a href="#support" data-i18n="nav_support">開発を応援</a>
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <p class="hero-kicker" data-i18n="hero_kicker">FREE WINDOWS DESKTOP TOOLS</p>
+        <h1 class="hero-title" data-i18n="hero_title">軽くて実用的な Windows アプリを、無料で。</h1>
+        <p class="hero-desc" data-i18n="hero_desc">
+          日常のちょっとした不便やゲーム環境を快適にする、単体実行（.exe）のデスクトップツールを公開しています。
+        </p>
+        <div class="hero-links">
+          <a class="pill-link" href="https://github.com/agodashi-apps" target="_blank" rel="noopener">
+            <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+          <a class="pill-link" href="https://note.com/agodashi_nabe" target="_blank" rel="noopener">
+            <span class="ico-badge ico-note" aria-hidden="true">n</span>
+            note
+          </a>
+          <a class="pill-link" href="https://x.com/NewAgodashi" target="_blank" rel="noopener">
+            <span class="ico-badge ico-x" aria-hidden="true">𝕏</span>
+            X (@NewAgodashi)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apps -->
+    <section id="apps" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="apps_heading">公開中のアプリ</h2>
+          <p class="muted" data-i18n="apps_sub">Windows 10 / 11 対応・インストール不要（ZIP を展開して .exe を起動するだけ）</p>
+        </div>
+
+        <div class="app-grid">
+          <!-- StickChecker -->
+          <article class="app-card">
+            <div class="app-top">
+              <img class="app-icon" src="assets/stickchecker.png" alt="StickChecker icon" width="56" height="56">
+              <div>
+                <div class="app-title-row">
+                  <h3>StickChecker</h3>
+                  <span class="ver-badge" data-repo="agodashi-apps/StickChecker">Latest</span>
+                </div>
+                <p class="app-tagline" data-i18n="sc_tagline">1000Hz 読み取り専用 アケコン・レバレス・パッド入力チェッカー</p>
+              </div>
+            </div>
+            <p class="app-desc" data-i18n="sc_desc">
+              XInput / DirectInput HID の入力を 1000Hz で計測し、60fps 格闘ゲームで抜けやすい 1F（16.67ms）未満の入力やチャタリング、0F 消失をリアルタイム可視化します。仮想ドライバ不使用・完全読み取り専用。
+            </p>
+            <ul class="tag-list">
+              <li data-i18n="sc_tag1">完全読み取り専用</li>
+              <li data-i18n="sc_tag2">10言語対応</li>
+              <li data-i18n="sc_tag3">オープンソース (MIT)</li>
+            </ul>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/agodashi-apps/StickChecker/releases/latest/download/StickChecker.zip">
+                <span data-i18n="btn_download">最新版をダウンロード (ZIP)</span>
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/agodashi-apps/StickChecker" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-ghost" href="https://note.com/agodashi_nabe/n/ncbe49294f9d9" target="_blank" rel="noopener">note</a>
+            </div>
+          </article>
+
+          <!-- Futamado -->
+          <article class="app-card">
+            <div class="app-top">
+              <img class="app-icon" src="assets/futamado.png" alt="Futamado icon" width="56" height="56">
+              <div>
+                <div class="app-title-row">
+                  <h3>ふたまど -Futamado-</h3>
+                  <span class="ver-badge" data-repo="agodashi-apps/futamado">Latest</span>
+                </div>
+                <p class="app-tagline" data-i18n="fm_tagline">YouTube &amp; Twitch 同時配信コメントビューアー</p>
+              </div>
+            </div>
+            <p class="app-desc" data-i18n="fm_desc">
+              YouTube と Twitch の同時配信コメントを1つのウィンドウで並べて閲覧・投稿できる軽量ビューアーです。別々表示・まとめて表示、配信開始通知、読み上げ（棒読みちゃん / VOICEVOX）、OBS オーバーレイ出力に対応しています。
+            </p>
+            <ul class="tag-list">
+              <li>YouTube / Twitch</li>
+              <li data-i18n="fm_tag2">配信開始通知</li>
+              <li data-i18n="fm_tag3">読み上げ / OBS連携</li>
+            </ul>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/agodashi-apps/futamado/releases/latest/download/Futamado.zip">
+                <span data-i18n="btn_download">最新版をダウンロード (ZIP)</span>
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/agodashi-apps/futamado/releases" target="_blank" rel="noopener">Releases</a>
+              <a class="btn btn-ghost" href="https://note.com/agodashi_nabe" target="_blank" rel="noopener">note</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SmartScreen -->
+    <section id="smartscreen" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="ss_heading">初回起動時の Windows SmartScreen 警告について</h2>
+        </div>
+        <div class="info-box">
+          <p data-i18n="ss_intro">
+            個人開発のフリーソフトであり有料のコード署名証明書を付けていないため、初回起動時に Windows Defender SmartScreen の青い警告画面（「Windows によって PC が保護されました」）が表示されることがあります。
+          </p>
+          <ol class="steps-list">
+            <li data-i18n="ss_step1">警告画面の左中ほどにある<strong>「詳細情報」</strong>をクリックします。</li>
+            <li data-i18n="ss_step2">下に現れる<strong>「実行」</strong>ボタンをクリックするとアプリが起動します（次回以降は表示されません）。</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support -->
+    <section id="support" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="sup_heading">開発を応援する / Support</h2>
+          <p class="muted" data-i18n="sup_desc">
+            公開しているアプリはすべて完全無料・機能制限なしで利用できます。もし気に入っていただけたら、開発の励みに任意の応援をいただけると嬉しいです。
+          </p>
+        </div>
+
+        <div class="support-grid">
+          <a class="support-card" href="https://note.com/agodashi_nabe" target="_blank" rel="noopener">
+            <div class="support-head">
+              <span class="ico-badge ico-note ico-lg" aria-hidden="true">n</span>
+              <div>
+                <h3>note</h3>
+                <span class="support-sub" data-i18n="sup_note_sub">日本の方はこちら（記事のチップで応援）</span>
+              </div>
+            </div>
+            <p class="support-text" data-i18n="sup_note_desc">
+              各アプリの紹介記事・使い方を公開しています。記事下のチップ（サポート）機能から気軽に応援いただけます。
+            </p>
+          </a>
+
+          <a class="support-card" href="https://github.com/sponsors/agodashi-apps" target="_blank" rel="noopener">
+            <div class="support-head">
+              <span class="ico-badge ico-gh ico-lg" aria-hidden="true">♥</span>
+              <div>
+                <div class="app-title-row">
+                  <h3>GitHub Sponsors</h3>
+                  <span class="soon-badge" data-i18n="sup_gh_badge">準備中</span>
+                </div>
+                <span class="support-sub" data-i18n="sup_gh_sub">For international &amp; GitHub users (One-time / Monthly)</span>
+              </div>
+            </div>
+            <p class="support-text" data-i18n="sup_gh_desc">
+              GitHub アカウントをお持ちの方・海外の方向けの支援窓口です（単発のコーヒー1杯から対応予定）。
+            </p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="muted">&copy; 2026 agodashi-apps</p>
+      <div class="footer-links">
+        <a href="https://github.com/agodashi-apps" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://note.com/agodashi_nabe" target="_blank" rel="noopener">note</a>
+        <a href="https://x.com/NewAgodashi" target="_blank" rel="noopener">X</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const I18N = {
+        ja: {
+          nav_apps: "アプリ一覧",
+          nav_smartscreen: "起動時の警告",
+          nav_support: "開発を応援",
+          hero_kicker: "FREE WINDOWS DESKTOP TOOLS",
+          hero_title: "軽くて実用的な Windows アプリを、無料で。",
+          hero_desc: "日常のちょっとした不便やゲーム環境を快適にする、単体実行（.exe）のデスクトップツールを公開しています。",
+          apps_heading: "公開中のアプリ",
+          apps_sub: "Windows 10 / 11 対応・インストール不要（ZIP を展開して .exe を起動するだけ）",
+          sc_tagline: "1000Hz 読み取り専用 アケコン・レバレス・パッド入力チェッカー",
+          sc_desc: "XInput / DirectInput HID の入力を 1000Hz で計測し、60fps 格闘ゲームで抜けやすい 1F（16.67ms）未満の入力やチャタリング、0F 消失をリアルタイム可視化します。仮想ドライバ不使用・完全読み取り専用。",
+          sc_tag1: "完全読み取り専用",
+          sc_tag2: "10言語対応",
+          sc_tag3: "オープンソース (MIT)",
+          fm_tagline: "YouTube & Twitch 同時配信コメントビューアー",
+          fm_desc: "YouTube と Twitch の同時配信コメントを1つのウィンドウで並べて閲覧・投稿できる軽量ビューアーです。別々表示・まとめて表示、配信開始通知、読み上げ（棒読みちゃん / VOICEVOX）、OBS オーバーレイ出力に対応しています。",
+          fm_tag2: "配信開始通知",
+          fm_tag3: "読み上げ / OBS連携",
+          btn_download: "最新版をダウンロード (ZIP)",
+          ss_heading: "初回起動時の Windows SmartScreen 警告について",
+          ss_intro: "個人開発のフリーソフトであり有料のコード署名証明書を付けていないため、初回起動時に Windows Defender SmartScreen の青い警告画面（「Windows によって PC が保護されました」）が表示されることがあります。",
+          ss_step1: "警告画面の左中ほどにある<strong>「詳細情報」</strong>をクリックします。",
+          ss_step2: "下に現れる<strong>「実行」</strong>ボタンをクリックするとアプリが起動します（次回以降は表示されません）。",
+          sup_heading: "開発を応援する / Support",
+          sup_desc: "公開しているアプリはすべて完全無料・機能制限なしで利用できます。もし気に入っていただけたら、開発の励みに任意の応援をいただけると嬉しいです。",
+          sup_note_sub: "日本の方はこちら（記事のチップで応援）",
+          sup_note_desc: "各アプリの紹介記事・使い方を公開しています。記事下のチップ（サポート）機能から気軽に応援いただけます。",
+          sup_gh_badge: "準備中",
+          sup_gh_sub: "海外・GitHub ユーザー向け（単発 / 月額）",
+          sup_gh_desc: "GitHub アカウントをお持ちの方・海外の方向けの支援窓口です（単発のコーヒー1杯から対応予定）。",
+        },
+        en: {
+          nav_apps: "Apps",
+          nav_smartscreen: "SmartScreen",
+          nav_support: "Support",
+          hero_kicker: "FREE WINDOWS DESKTOP TOOLS",
+          hero_title: "Lightweight, practical Windows tools — free for everyone.",
+          hero_desc: "Standalone (.exe) desktop utilities crafted for everyday workflows and fighting-game setups. No installer required.",
+          apps_heading: "Published Apps",
+          apps_sub: "Windows 10 / 11 — Portable ZIP, just extract and run.",
+          sc_tagline: "1000Hz Read-Only Arcade Stick, Leverless & Gamepad Input Analyzer",
+          sc_desc: "Polls XInput / DirectInput HID at 1000Hz to visualize sub-1F (<16.67ms) dropped inputs, chatter, and 0F misses in 60fps fighting games. 100% read-only with zero virtual drivers.",
+          sc_tag1: "100% Read-Only",
+          sc_tag2: "10 Languages",
+          sc_tag3: "Open Source (MIT)",
+          fm_tagline: "YouTube & Twitch Dual-Stream Comment Viewer",
+          fm_desc: "A lightweight desktop viewer to read and post comments across YouTube and Twitch simulcasts in one window. Features split/unified views, live notifications, TTS (BouyomiChan / VOICEVOX), and OBS overlay.",
+          fm_tag2: "Live Notifications",
+          fm_tag3: "TTS & OBS Overlay",
+          btn_download: "Download Latest (ZIP)",
+          ss_heading: "About Windows SmartScreen Warnings",
+          ss_intro: "Because these indie apps are distributed free of charge without a paid code-signing certificate, Windows Defender SmartScreen may show a 'Windows protected your PC' prompt on first launch.",
+          ss_step1: "Click <strong>More info</strong> on the SmartScreen dialog.",
+          ss_step2: "Click <strong>Run anyway</strong> to launch the app (this only appears on the first run).",
+          sup_heading: "Support Development",
+          sup_desc: "All apps are completely free with no paywalled features. If you find them useful, optional support is always appreciated!",
+          sup_note_sub: "For Japanese users (note tip / support)",
+          sup_note_desc: "App introductions and guides are published on note. You can send an optional tip from any article page.",
+          sup_gh_badge: "Coming Soon",
+          sup_gh_sub: "For international & GitHub users (One-time / Monthly)",
+          sup_gh_desc: "Support via GitHub Sponsors (one-time coffee or monthly sponsorship, coming soon).",
+        }
+      };
+
+      const btn = document.getElementById("lang-toggle");
+      let lang = (navigator.language || "ja").toLowerCase().startsWith("ja") ? "ja" : "en";
+
+      function applyLang(l) {
+        lang = l;
+        document.documentElement.lang = l;
+        const dict = I18N[l] || I18N.ja;
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const k = el.getAttribute("data-i18n");
+          if (dict[k]) el.innerHTML = dict[k];
+        });
+        btn.textContent = l === "ja" ? "EN" : "日本語";
+      }
+
+      btn.addEventListener("click", () => applyLang(lang === "ja" ? "en" : "ja"));
+      applyLang(lang);
+
+      // 最新版タグを GitHub Releases API から非同期で取得（失敗時は "Latest" のまま）
+      document.querySelectorAll(".ver-badge[data-repo]").forEach((badge) => {
+        const repo = badge.getAttribute("data-repo");
+        fetch(`https://api.github.com/repos/${repo}/releases/latest`, {
+          headers: { Accept: "application/vnd.github+json" }
+        })
+          .then((r) => (r.ok ? r.json() : null))
+          .then((d) => {
+            if (d && d.tag_name) badge.textContent = d.tag_name;
+          })
+          .catch(() => {});
+      });
+    })();
+  </script>
+</body>
+</html>
